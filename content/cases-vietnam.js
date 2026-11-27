@@ -1,0 +1,98 @@
+/* Các trường phân tích bám theo cùng một cấu trúc để so sánh được các tình huống. */
+Atlas.add('cases', [
+  {
+    id: 'case-vn-credit-cycle', region: 'vn', period: '2022–2023', title: 'Chu kỳ tín dụng Việt Nam sau giai đoạn mở cửa lại',
+    summary: 'Cùng một thời kỳ có thể chứng kiến căng thẳng thanh khoản, rồi tín dụng tăng chậm dù chính sách nới lỏng.',
+    concepts: ['business-cycle', 'money-creation', 'credit-quota', 'liquidity-risk', 'solvency', 'connected-lending'], chain: 'credit-to-property',
+    background: 'Năm 2022, cầu phục hồi sau mở cửa cùng áp lực lạm phát và tỷ giá quốc tế. Sang năm 2023 thị trường bất động sản, trái phiếu và ngoại thương gặp khó, làm dự báo dòng tiền của người vay kém chắc chắn hơn.',
+    mechanism: 'Đọc theo hai chiều. Ban đầu, giá vốn và thanh khoản hạn chế năng lực cấp vốn. Sau đó khi lãi giảm, cầu vay đủ chuẩn và khẩu vị rủi ro có thể phục hồi chậm. Việc giải ngân phòng thủ tiếp tục gây áp lực vốn lưu động lên doanh nghiệp.',
+    stakeholders: 'NHNN điều hành thanh khoản và giám sát. Ngân hàng cân đối tiền gửi, room, vốn và rủi ro. Doanh nghiệp thương lượng nợ, nhà cung cấp nhìn lịch thanh toán và người gửi tiền tìm nơi gửi an toàn.',
+    incentives: 'Ngân hàng có thể ưu tiên khách ít rủi ro hoặc có tài sản tốt. Doanh nghiệp khó khăn tìm cách kéo dài kỳ hạn. Tổ chức giám sát cần theo dõi chất lượng thực của khoản nợ sau gia hạn.',
+    consequences: 'Tăng trưởng tín dụng thấp có thể đi cùng nợ xấu cao hơn và nhu cầu dự phòng. Doanh nghiệp phụ thuộc vốn ngắn hạn chịu tác động mạnh hơn doanh nghiệp đủ tiền mặt.',
+    broader: 'Khi nhiều ngành cùng giảm nhập kho và đầu tư, cầu nội địa yếu thêm. So sánh đơn hàng, dư nợ mới, nợ tái cơ cấu và tiền gửi để nhận diện kênh phản hồi.',
+    lessons: 'Hỏi ba câu riêng: ngân hàng có thể cho vay không, ngân hàng muốn cho vay không, và doanh nghiệp có dự án đủ tốt để vay không?',
+    figures: [{ label: 'Tỷ lệ nợ xấu theo chuỗi được World Bank trích', value: '1,9% → 2,9% dư nợ', period: '12/2022 → 3/2023', source: '[Ngân hàng Thế giới, Taking Stock 8/2023, hình 1.22](https://documents1.worldbank.org/curated/en/099408408092319382/pdf/IDU0301a3e760c732046e509d3106e81810de4b9.pdf)' }],
+    questions: [{ q: 'Lãi suất giảm nhưng tín dụng chưa hồi phục. Bạn cần chuỗi dữ liệu nào để tách cầu yếu khỏi nguồn cung hạn chế?', a: 'Xem số hồ sơ, hồ sơ đạt chuẩn, hồ sơ bị từ chối, giải ngân mới, room còn lại, tỷ lệ quá hạn, dòng tiền khách và nhóm ngành. Một chỉ tiêu tăng trưởng tổng hợp không đủ.' }]
+  },
+  {
+    id: 'case-vn-bond-2022', region: 'vn', period: 'Cuối 2022–nửa đầu 2023', title: 'Khi kênh trái phiếu doanh nghiệp Việt Nam bị nghẽn',
+    summary: 'Sốc niềm tin và sụt phát hành làm lộ lượng nợ đáo hạn của các doanh nghiệp dựa vào vốn mới.',
+    concepts: ['adverse-selection', 'credit-spread', 'liquidity-risk', 'working-capital', 'free-cash-flow', 'solvency'],
+    background: 'Sau giai đoạn phát hành nhanh, một số vụ việc liên quan đến phát hành trái phiếu và điều kiện vốn xấu đi làm nhà đầu tư thận trọng hơn. Bất động sản suy yếu làm dòng tiền ở nhiều bên phát hành khó dự báo.',
+    mechanism: 'Khi người mua khó phân biệt chất lượng tín dụng, họ đòi phần bù cao hoặc dừng mua. Doanh nghiệp dựa vào phát hành mới để đảo nợ phải ưu tiên trả nợ, bán tài sản, đàm phán hoặc chậm thanh toán.',
+    stakeholders: 'Tổ chức phát hành, trái chủ, bên phân phối, ngân hàng cho vay, nhà cung cấp và người mua nhà cùng chịu tác động nhưng có quyền pháp lý khác nhau.',
+    incentives: 'Bên phát hành muốn kéo dài thời gian. Trái chủ ưu tiên bảo toàn vốn và minh bạch tài sản bảo đảm. Bên phân phối có động cơ giữ uy tín, đồng thời cần làm rõ nghĩa vụ cụ thể theo hợp đồng.',
+    consequences: 'Chậm thanh toán làm rủi ro tín dụng hiện thực hóa. Trả bằng tài sản hoặc kéo dài thời hạn cần định giá khả năng thu hồi theo nhiều kịch bản.',
+    broader: 'Doanh nghiệp chuyển tìm vốn ngân hàng đúng lúc ngân hàng thận trọng. Dự án thiếu vốn có thể giảm hợp đồng với nhà thầu và làm người mua nhà trì hoãn giao dịch.',
+    lessons: 'Đọc người có nghĩa vụ trả, tài liệu bảo đảm, dòng tiền ròng và lịch đáo hạn. Kiểm tra nghĩa vụ được bảo lãnh bằng văn bản trước khi gán uy tín của bên phân phối cho trái phiếu.',
+    figures: [{ label: 'Nghĩa vụ trái phiếu bị vi phạm thanh toán theo tổng hợp của World Bank', value: '128,5 nghìn tỷ VND', period: 'Số liệu được báo cáo trong Taking Stock tháng 8/2023, phần diễn biến nửa đầu 2023', source: '[Ngân hàng Thế giới, Taking Stock 8/2023](https://documents1.worldbank.org/curated/en/099408408092319382/pdf/IDU0301a3e760c732046e509d3106e81810de4b9.pdf)' }],
+    questions: [{ q: 'Gia hạn nợ có thể giúp cả hai bên khi nào? Khi nào nó chỉ kéo dài tổn thất?', a: 'So sánh giá trị thu hồi nếu thanh lý hôm nay với giá trị và mốc dòng tiền khi chờ. Gia hạn có ích nếu dự án đủ vốn hoàn tất và có nguồn trả đáng tin, kèm cơ chế giám sát.' }]
+  },
+  {
+    id: 'case-vn-property-bank', region: 'vn', period: '2022–2024', title: 'Bất động sản và ngân hàng qua cùng một tài sản bảo đảm',
+    summary: 'Dự án chậm bán làm giảm dòng tiền trả nợ, còn giá tài sản bảo đảm giảm đúng lúc ngân hàng cần thu hồi.',
+    concepts: ['asset-bubble', 'solvency', 'financial-leverage', 'connected-lending', 'systemic-risk'], chain: 'credit-to-property',
+    background: 'Các báo cáo giám sát Việt Nam sau căng thẳng 2022 ghi nhận khó khăn ở thị trường nhà ở và trái phiếu, với mối liên hệ tới cho vay và chất lượng tài sản ngân hàng.',
+    mechanism: 'Nối từng dòng: tiền đặt mua và doanh thu dự án trả nhà thầu, lãi và gốc. Khi dự án chậm, tài sản thế chấp cùng ngành khó bán. Ngân hàng có thể phải lập thêm dự phòng dù cho vay bất động sản trực tiếp chỉ là một phần phơi nhiễm.',
+    stakeholders: 'Chủ đầu tư, người mua trả trước, ngân hàng, trái chủ, nhà thầu, cơ quan pháp lý dự án.',
+    incentives: 'Chủ đầu tư muốn hoàn tất để mở dòng tiền, người mua muốn nhận nhà, chủ nợ muốn bảo vệ quyền ưu tiên. Áp lực ghi nhận lỗ sớm hay muộn làm lựa chọn xử lý khác nhau.',
+    consequences: 'Tổn thất phụ thuộc tình trạng pháp lý, chi phí hoàn tất, dòng tiền đủ chia và giá bán sau cú sốc. Cùng một tỷ lệ cho vay trên giá trị ban đầu có thể tạo mức thu hồi rất khác.',
+    broader: 'Tín dụng và xây dựng suy yếu tác động việc làm, hàng vật liệu và tiêu dùng. Hỗ trợ dự án còn khả thi có thể giảm tổn thất, còn duy trì dự án kém khả thi giữ vốn ở nơi sinh lời thấp.',
+    lessons: 'Dựng ma trận phơi nhiễm theo khách vay, tài sản bảo đảm, nhà tài trợ và dòng tiền cuối cùng. Dùng giá có thể thu hồi trong kịch bản căng thẳng.',
+    sources: ['[IMF, tham vấn Việt Nam 2025, phần rủi ro tài chính](https://www.imf.org/-/media/files/publications/cr/2025/english/1vnmea2025001-source-pdf.pdf)']
+  },
+  {
+    id: 'case-vn-fdi-export', region: 'vn', period: 'Đổi Mới đến 2023', title: 'Đổi Mới, FDI và bước chuyển từ xuất khẩu sang tạo giá trị',
+    summary: 'Mở cửa thương mại đưa sản xuất vào mạng lưới toàn cầu. Liên kết nhà cung cấp quyết định phần thu nhập và kỹ năng giữ lại.',
+    concepts: ['export-upgrading', 'current-account', 'balance-of-payments', 'exchange-rate', 'working-capital'],
+    background: 'Đổi Mới mở đường cho khu vực tư nhân và đầu tư nước ngoài. Tiếp cận thị trường quốc tế và mạng lưới sản xuất mở rộng cơ hội xuất khẩu, đặc biệt trong chế tạo.',
+    mechanism: 'Tập đoàn nước ngoài đưa đơn hàng, vốn và tiêu chuẩn. Nhà cung cấp nội địa cần đáp ứng chất lượng, thời hạn, vốn lưu động. Nhập linh kiện và chuyển lợi nhuận khiến hiệu ứng lên thu nhập trong nước khác kim ngạch gộp.',
+    stakeholders: 'Nhà đầu tư nước ngoài, nhà cung cấp Việt Nam, người lao động, trường nghề, hải quan và chính quyền địa phương.',
+    incentives: 'Nhà đầu tư ưu tiên độ tin cậy và chi phí toàn mạng lưới. Chính quyền cân nhắc thu hút việc làm với chi phí ưu đãi. Nhà cung cấp phải cân nhắc đầu tư trước khi có đơn hàng chắc chắn.',
+    consequences: 'Ngoại tệ từ xuất khẩu đi cùng nhu cầu ngoại tệ nhập đầu vào. Một nhà cung cấp nâng chất lượng có thể cải thiện biên lợi nhuận nếu có đủ công suất và đa dạng khách hàng.',
+    broader: 'Lan tỏa qua kỹ năng, nhà cung ứng và dịch vụ có thể tăng năng suất. Tập trung vào ít sản phẩm hoặc đối tác làm tăng nhạy cảm với chu kỳ và quy tắc thương mại.',
+    lessons: 'Đọc song song kim ngạch, giá trị gia tăng nội địa, năng suất và thu nhập. Đối chiếu theo ngành để tránh gán cùng một hiệu ứng cho mọi dự án FDI.',
+    figures: [{ label: 'Tỷ trọng xuất khẩu của doanh nghiệp có vốn đầu tư nước ngoài', value: '73% kim ngạch xuất khẩu', period: '2023', source: '[Ngân hàng Thế giới, phân tích chính sách công nghiệp Việt Nam](https://documents1.worldbank.org/curated/en/099040726112040954/pdf/P512544-85a8b56a-bd86-42ba-b0c7-f52661ae2879.pdf)' }],
+    questions: [{ q: 'Xuất khẩu tăng nhưng ít doanh nghiệp nội địa tham gia chuỗi cung cấp. Nêu một đầu tư công và một giải pháp tài chính có thể gỡ nút thắt.', a: 'Ví dụ đào tạo và phòng kiểm định dùng chung giúp đạt tiêu chuẩn, còn tài trợ theo đơn hàng giảm khoảng trống vốn lưu động. Đo doanh số nhà cung cấp và năng suất sau can thiệp.' }]
+  },
+  {
+    id: 'case-vn-monetary-fx-2022', region: 'vn', period: '2022', title: 'Tỷ giá và điều hành thanh khoản Việt Nam năm 2022',
+    summary: 'USD mạnh đặt cạnh nhu cầu ổn định hệ thống trong nước, buộc nhà điều hành dùng nhiều công cụ với mục tiêu khác nhau.',
+    concepts: ['exchange-rate', 'policy-rate', 'impossible-trinity', 'currency-peg', 'capital-flight', 'fx-hedging'], chain: 'peg-to-debt',
+    background: 'Thắt chặt tiền tệ ở Mỹ và biến động quốc tế gây áp lực lên nhiều đồng tiền. Trong nước, điều kiện vốn cũng căng vì hệ thống ngân hàng và thị trường trái phiếu chịu các cú sốc riêng.',
+    mechanism: 'Tỷ giá linh hoạt hơn cho phép hấp thụ một phần cú sốc. Bán ngoại tệ có thể hút VND, trong khi bơm thanh khoản qua công cụ khác giúp giao dịch liên ngân hàng. Lãi suất thay đổi chi phí giữ VND và chi phí vay.',
+    stakeholders: 'NHNN, ngân hàng thương mại, nhà nhập khẩu, nhà xuất khẩu, doanh nghiệp vay ngoại tệ và nhà đầu tư danh mục.',
+    incentives: 'Người vay USD mua ngoại tệ sớm để tránh chi phí bất ngờ. Ngân hàng cần thanh khoản VND để thanh toán. NHNN cân đối sức ép mất giá, ổn định giá và sức khỏe hệ thống.',
+    consequences: 'Biên rộng làm tăng phạm vi giá giao dịch có thể điều chỉnh. Nhà nhập khẩu thu VND và bên có nợ USD chưa phòng hộ chịu tác động khác nhà xuất khẩu có nguồn USD ròng.',
+    broader: 'Lãi suất và tỷ giá truyền qua giá nhập, vốn lưu động và quyết định đầu tư với độ trễ khác nhau. Thương mại và dòng tài chính có thể tạo áp lực ngược chiều.',
+    lessons: 'Tách mục tiêu từng công cụ. Đọc tỷ giá trung tâm, giá thị trường, dự trữ và lãi liên ngân hàng trước khi giải thích một thay đổi chính sách.',
+    figures: [{ label: 'Biên độ giao dịch quanh tỷ giá trung tâm', value: '±3% → ±5%', period: '10/2022', source: '[IMF, phụ lục tham vấn Việt Nam 2025](https://www.elibrary.imf.org/view/journals/002/2025/283/article-A002-en.xml)' }]
+  },
+  {
+    id: 'case-vn-capital-market', region: 'vn', period: '2022–2026', title: 'Phát triển thị trường vốn Việt Nam qua hạ tầng và niềm tin',
+    summary: 'Chuyển thêm nguồn vốn dài hạn qua thị trường đòi hỏi công bố, thanh toán, cơ sở nhà đầu tư và mức thanh khoản phù hợp.',
+    concepts: ['equity-valuation', 'credit-spread', 'adverse-selection', 'capital-account', 'asset-allocation', 'private-equity'],
+    background: 'Sau gián đoạn thị trường trái phiếu, Việt Nam tiếp tục cải thiện hạ tầng và quy trình tiếp cận thị trường. Sự kiện tái phân loại của FTSE Russell được Ngân hàng Thế giới phân tích năm 2026 là một mốc để xem xét các cải cách.',
+    mechanism: 'Hạ tầng giao dịch và thanh toán giảm ma sát. Công bố và quyền thực thi giảm chi phí thẩm định. Chỉ số tham chiếu có thể tạo nhu cầu tái cơ cấu danh mục khi trọng số thay đổi.',
+    stakeholders: 'Cơ quan quản lý, các sở giao dịch, tổ chức lưu ký, tổ chức phát hành, trung gian, nhà đầu tư cá nhân, bảo hiểm và quỹ đầu tư.',
+    incentives: 'Công ty muốn vốn dài hạn với chi phí thấp. Quỹ cần khả năng vào và ra thị trường. Cơ quan quản lý cân đối mở cửa, chất lượng công bố và rủi ro vận hành.',
+    consequences: 'Dòng vốn dự kiến phụ thuộc thời điểm thực hiện, trọng số và quy mô quỹ thực sự bám theo chỉ số. Thanh khoản thứ cấp và giao dịch sơ cấp cần được đo riêng.',
+    broader: 'Sở hữu một thị trường vốn sâu hơn có thể đa dạng nguồn tài trợ. Doanh nghiệp nhỏ và phát hành rủi ro vẫn cần công cụ và tiêu chuẩn phân phối phù hợp.',
+    lessons: 'Tách điều kiện tiếp cận, độ bao phủ chỉ số, tỷ trọng cổ phiếu tự do chuyển nhượng và số vốn tổ chức phát hành thực nhận.',
+    sources: ['[Ngân hàng Thế giới, cải cách thị trường vốn Việt Nam năm 2026](https://www.worldbank.org/en/news/feature/2026/04/22/a-turning-point-for-viet-nam-s-capital-markets)']
+  },
+  {
+    id: 'case-vn-fpt', region: 'vn', period: 'Năm tài chính 2024', title: 'FPT qua lăng kính chất lượng tăng trưởng và cấu trúc vốn',
+    summary: 'Doanh thu hợp nhất là điểm xuất phát để truy biên lợi nhuận, vốn lưu động và nhu cầu đầu tư của từng mảng.',
+    concepts: ['earnings-quality', 'working-capital', 'roic', 'capital-allocation', 'operating-leverage', 'export-upgrading'], chain: 'cash-conversion-to-value',
+    background: 'Báo cáo thường niên năm 2024 trình bày hoạt động công nghệ, viễn thông và giáo dục cùng các đơn vị liên quan. Mỗi mảng cần con người, tài sản dài hạn và vốn lưu động theo cách khác nhau.',
+    mechanism: 'Tách tăng doanh thu do lượng, giá, tỷ giá và phạm vi hợp nhất. Dịch vụ công nghệ có chi phí nhân sự và công nợ theo hợp đồng, còn hạ tầng viễn thông cần đầu tư duy trì. Đối chiếu lợi nhuận hoạt động, dòng tiền và phần vốn đã cam kết.',
+    stakeholders: 'Khách hàng, kỹ sư, cổ đông, ngân hàng, nhà cung cấp thiết bị và các đơn vị trong tập đoàn.',
+    incentives: 'Ban điều hành theo đuổi tăng trưởng và năng lực cung ứng. Nhà đầu tư cần ước mức lợi nhuận trên phần vốn tăng thêm. Chủ nợ quan tâm tiền thu và nghĩa vụ đến hạn.',
+    consequences: 'Tăng thu có thể cần thêm vốn lưu động hoặc tài sản. Lợi nhuận tăng cùng dòng tiền bền vững sẽ có ý nghĩa khác với tăng doanh thu nhờ điều khoản thu tiền dài hơn.',
+    broader: 'Dịch vụ công nghệ xuất khẩu minh họa khả năng tham gia chuỗi giá trị qua kỹ năng và dịch vụ, đi cùng cạnh tranh về lao động và biến động nhu cầu công nghệ toàn cầu.',
+    lessons: 'Dùng số liệu hợp nhất để xác định quy mô, rồi lập cầu nối từ cơ cấu mảng sang lợi nhuận, tiền và mức đầu tư. Tránh áp một bội số chung nếu rủi ro và nhu cầu vốn khác nhau.',
+    figures: [{ label: 'Doanh thu hợp nhất', value: '62.849 tỷ VND, làm tròn', period: 'Năm tài chính 2024', source: '[FPT, Báo cáo thường niên 2024](https://fpt.com/-/media/project/fpt-corporation/fpt/ir/general-meetings-of-shareholders/bao_cao_thuong_nien_fpt_2024.pdf)' }],
+    questions: [{ q: 'Khi doanh thu dịch vụ nước ngoài tăng, phân biệt tăng giá trị thực với hiệu ứng tỷ giá bằng cách nào?', a: 'Đọc doanh thu theo đồng tiền cố định hoặc theo địa bàn, số hợp đồng, giá và mức sử dụng nhân sự, rồi đối chiếu công nợ, biên và tiền thu.' }]
+  }
+]);

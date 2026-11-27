@@ -1,0 +1,57 @@
+/* LĨNH VỰC F — VIỆT NAM & KINH TẾ SO SÁNH */
+Atlas.add('concepts', [
+  {
+    id: 'credit-quota', en: 'Bank Credit Growth Ceiling', vi: 'Hạn mức tăng trưởng tín dụng', short: 'Room tín dụng', domain: 'F', cat: 2, level: 2,
+    prereq: ['bank-business-model', 'money-creation'], cfa: ['I-ECO', 'II-ECO'],
+    summary: 'Hạn mức tăng trưởng tín dụng là ràng buộc về lượng. Khi hạn mức chạm trần, lãi suất hấp dẫn và ngân hàng có thanh khoản vẫn có thể chưa đủ để doanh nghiệp vay thêm.',
+    definition: 'Hạn mức tăng trưởng tín dụng, thường gọi là room tín dụng, là mức tăng dư nợ tối đa được cơ quan quản lý giao hoặc điều chỉnh cho một tổ chức trong một kỳ, theo phạm vi và cơ sở tính của cơ chế áp dụng.',
+    intuition: 'Một chợ chỉ cấp số chỗ có hạn cho từng quầy. Khi một quầy hết chỗ, thêm khách chấp nhận giá cao cũng chưa giúp quầy phục vụ thêm cho đến khi có chỗ trống hoặc được cấp thêm.',
+    mechanism: 'Trong một kỳ, dư nợ tăng theo giải ngân ròng và các điều chỉnh thuộc phạm vi tính. Khi giới hạn có hiệu lực thực tế, ngân hàng cân nhắc ưu tiên khách hàng, kỳ hạn và lợi nhuận điều chỉnh rủi ro. Thu nợ có thể mở phần dư địa; điều chỉnh chỉ tiêu có thể thay đổi nguồn cung tín dụng trước khi lãi suất đổi.',
+    professional: 'Đọc riêng ràng buộc room, vốn tự có, thanh khoản, chất lượng khoản vay và nhu cầu vay. Khi doanh nghiệp dự báo giải ngân, cần phân biệt hạn mức nội bộ khách hàng với khả năng giải ngân ở cấp ngân hàng.',
+    phrases: ['“Ngân hàng còn room nhưng chưa nhận hồ sơ mới.” — hãy tìm ràng buộc vốn, thanh khoản, giá hoặc khẩu vị rủi ro đang chi phối.'],
+    implications: 'Lượng tín dụng có thể phản ứng không đều giữa ngân hàng và ngành. Nếu kênh ngân hàng hạn chế, doanh nghiệp đủ điều kiện có thể chuyển sang trái phiếu hoặc vốn cổ phần, còn doanh nghiệp nhỏ dễ chịu áp lực vốn lưu động hơn.',
+    corporate: 'Một nhà xuất khẩu có mùa thu mua ngắn nên xác nhận phần hạn mức thực sự cam kết, điều kiện giải ngân và lịch thu nợ trước khi ký hợp đồng giao hàng.',
+    vietnam: 'Trong tham vấn năm 2025, IMF ghi nhận cơ chế giới hạn tăng trưởng tín dụng và đề xuất thay bằng một khung an toàn được cải thiện. [[case-vn-credit-cycle]] dùng cơ chế từng áp dụng để đọc cách tín dụng phản ứng trong giai đoạn 2022–2023.',
+    global: 'Khung Basel đặt yêu cầu vốn và thanh khoản gắn với rủi ro và bảng cân đối. Ràng buộc vốn có thể hạn chế tăng dư nợ một cách gián tiếp; hạn mức tăng trưởng kiểm soát trực tiếp hơn tốc độ tăng được phép.',
+    distinctions: 'Room tín dụng ở cấp ngân hàng khác hạn mức khoản vay của một khách. Trần lãi suất điều chỉnh giá, còn hạn mức tăng trưởng điều chỉnh lượng.',
+    critical: 'Room được cấp thêm có thể không tạo khoản vay mới nếu doanh nghiệp thiếu đơn hàng hoặc ngân hàng lo nợ xấu. So sánh tín dụng theo ngành, lãi suất thực trả và mức sử dụng room trước khi gán nguyên nhân.',
+    questions: [{ q: 'Hai ngân hàng cùng giảm lãi suất. Một bên gần hết room, bên kia còn room nhưng nợ xấu tăng. Bạn kiểm tra gì để dự báo ngân hàng nào sẽ giải ngân nhiều hơn?', a: 'Xem dư nợ còn có thể tăng, lịch trả nợ, vốn và dự phòng, tiền gửi, hồ sơ khách đủ chuẩn và chính sách phân bổ theo ngành. Cả hai đều có thể giải ngân thấp vì ràng buộc khác nhau.' }],
+    sources: ['[IMF, khuyến nghị về công cụ hạn mức tín dụng năm 2025](https://www.imf.org/en/news/articles/2025/06/24/pr-25214-vietnam-imf-staff-completes-2025-article-iv-mission)', '[Basel, nguyên tắc giám sát ngân hàng](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25)']
+  },
+  {
+    id: 'connected-lending', en: 'Related-Party Lending (Insider Lending)', vi: 'Cho vay bên có liên quan', domain: 'F', cat: 14, level: 3,
+    prereq: ['bank-business-model', 'moral-hazard', 'solvency'], cfa: ['I-ETH', 'II-ETH', 'II-FSA', 'III-ETH'],
+    summary: 'Quan hệ sở hữu hoặc kiểm soát có thể làm suy yếu thẩm định tín dụng và che giấu mức tập trung kinh tế thực sự của một ngân hàng.',
+    definition: 'Cho vay bên có liên quan là cấp tín dụng cho cá nhân hoặc tổ chức có quan hệ sở hữu, kiểm soát, quản lý hoặc lợi ích liên quan với bên cho vay theo khung áp dụng. Trong phân tích cần truy tới lợi ích và nguồn trả nợ thực.',
+    intuition: 'Người quản lý quỹ chung cho công ty của người thân vay. Ngay cả khi hợp đồng có đầy đủ chữ ký, các thành viên khác cần biết ai quyết định điều khoản và ai chịu mất vốn nếu khoản vay hỏng.',
+    mechanism: 'Người có ảnh hưởng có thể định hướng thẩm định, định giá tài sản hoặc gia hạn khoản yếu. Các pháp nhân có tên khác nhau vẫn có thể cùng phụ thuộc một dòng tiền hoặc một dự án, làm danh mục nhìn đa dạng hơn rủi ro thực tế.',
+    professional: 'Lập sơ đồ chủ sở hữu hưởng lợi và quyền kiểm soát, truy giao dịch bảo lãnh chéo và so sánh điều khoản với khách hàng độc lập. Xem người có xung đột đã rút khỏi quyết định phê duyệt hay chưa.',
+    phrases: ['“Năm pháp nhân nhưng chỉ một nguồn trả nợ.” — hãy cộng gộp phơi nhiễm và thử cú sốc đồng thời ở cấp nhóm.'],
+    implications: 'Khi dự án chung suy yếu, các khoản vay có thể xấu đi cùng lúc. Tài sản thế chấp cùng loại cũng mất giá, làm tăng tổn thất và nhu cầu vốn đúng lúc uy tín huy động suy giảm.',
+    corporate: 'Một nhóm công ty vay qua từng pháp nhân và đưa cùng loại cổ phần chưa niêm yết làm tài sản bảo đảm. Người thẩm định cần định giá theo khả năng bán khi cả nhóm gặp khó và kiểm tra quyền ưu tiên của từng chủ nợ.',
+    vietnam: 'Trong [[case-vn-credit-cycle]], hãy dùng sơ đồ sở hữu làm bài tập đọc rủi ro tập trung. Báo cáo thường niên và thuyết minh bên liên quan giúp đặt câu hỏi ban đầu, còn kết luận vi phạm cần tài liệu pháp lý và bằng chứng từng giao dịch.',
+    global: 'Nguyên tắc 20 của Basel yêu cầu giám sát giao dịch bên liên quan, điều khoản theo giao dịch độc lập và biện pháp kiểm soát xung đột lợi ích.',
+    distinctions: 'Cho vay bên có liên quan chỉ mối quan hệ của các bên. Rủi ro tập trung chỉ mức độ các khoản phơi nhiễm chịu chung một nguồn rủi ro. Một danh mục có thể tập trung dù mọi khách hàng đều độc lập về sở hữu.',
+    critical: 'Công bố giao dịch và phê duyệt độc lập giúp kiểm soát nhưng phụ thuộc vào chất lượng dữ liệu về sở hữu hưởng lợi. Tài sản bảo đảm có giá ghi sổ cao vẫn có thể kém hữu ích khi giá cùng giảm với dòng tiền.',
+    questions: [{ q: 'Ngân hàng có hồ sơ vay chia đều cho nhiều công ty cùng ngành. Thông tin gì giúp phân biệt tập trung ngành với tập trung bên liên quan?', a: 'Kiểm tra sở hữu hưởng lợi, quyền bổ nhiệm, quản lý chung, bảo lãnh chéo, nguồn trả nợ và luồng tiền giữa các bên. Kết hợp hồ sơ để đánh giá rủi ro ngành và rủi ro nhóm riêng.' }],
+    sources: ['[Basel, Nguyên tắc 20 về giao dịch với bên liên quan](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25)', '[IMF, tham vấn Việt Nam 2025](https://www.imf.org/-/media/files/publications/cr/2025/english/1vnmea2025001-source-pdf.pdf)']
+  },
+  {
+    id: 'export-upgrading', en: 'Export-Led Growth and Value Chain Upgrading', vi: 'Tăng trưởng xuất khẩu và nâng cấp chuỗi giá trị', short: 'Nâng cấp xuất khẩu', domain: 'F', cat: 1, level: 2,
+    prereq: ['current-account', 'exchange-rate'], cfa: ['I-ECO', 'II-ECO', 'III-AA'],
+    summary: 'Xuất khẩu mở rộng quy mô sản xuất. Thu nhập nội địa còn phụ thuộc phần giá trị tạo trong nước và khả năng chuyển sang công đoạn có năng suất cao.',
+    definition: 'Tăng trưởng dựa vào xuất khẩu khai thác nhu cầu nước ngoài để mở rộng sản xuất và học hỏi. Nâng cấp chuỗi giá trị là chuyển sang quy trình, sản phẩm hoặc chức năng tạo giá trị cao hơn như kỹ thuật, thiết kế và dịch vụ.',
+    intuition: 'Một tiệm bán bánh theo thương hiệu của đối tác có doanh số cao nhưng phải mua hầu hết nguyên liệu và trả phí thương hiệu. Tự phát triển sản phẩm có thể tạo phần thu nhập lớn hơn, kèm chi phí thử nghiệm và nguy cơ thất bại.',
+    mechanism: 'Đầu tư trực tiếp nước ngoài (FDI) có thể mang vốn, công nghệ và mạng lưới khách hàng. Tác động lan tỏa phụ thuộc khả năng doanh nghiệp nội địa đạt tiêu chuẩn nhà cung cấp, đào tạo lao động và có vốn để nâng cấp. Xuất khẩu gộp bao gồm linh kiện nhập, còn giá trị gia tăng nội địa đo phần tạo trong nước.',
+    professional: 'Tách kim ngạch gộp, giá trị gia tăng nội địa, thu nhập lao động và lợi nhuận chuyển ra nước ngoài. Khi đánh giá một ưu đãi thu hút FDI, theo dõi đơn hàng thật cho nhà cung cấp nội địa, kỹ năng chuyển giao và chi phí ngân sách.',
+    phrases: ['“Chúng ta tăng thị phần xuất khẩu, nhưng phần giá trị giữ lại cần được kiểm tra.” — xem hàm lượng nhập khẩu và các công đoạn do doanh nghiệp trong nước đảm nhận.'],
+    implications: 'Đơn hàng nước ngoài tạo nhu cầu vốn lưu động, ngoại tệ và đầu tư hạ tầng. Tập trung vào một thị trường hoặc khâu lắp ráp có thể làm dòng tiền nhạy với chu kỳ cầu, tiêu chuẩn xuất xứ và gián đoạn logistic.',
+    corporate: 'Nhà cung cấp linh kiện có thể đầu tư dây chuyền đạt chuẩn để giành hợp đồng dài hạn. CFO cần mô phỏng tỷ lệ sử dụng máy, điều khoản thanh toán và rủi ro khách hàng lớn rút đơn sau khi đã đầu tư.',
+    vietnam: 'Sau Đổi Mới và hội nhập thương mại, khu vực có vốn nước ngoài trở thành lực lượng xuất khẩu lớn. [[case-vn-fdi-export]] giải thích cách dùng tỷ trọng xuất khẩu của khối FDI mà vẫn giữ riêng câu hỏi về giá trị nội địa.',
+    global: 'Hàn Quốc là đối chiếu cho quá trình xây năng lực sản xuất nội địa và công nghệ. Mô hình doanh nghiệp, vốn và bối cảnh thương mại của Hàn Quốc khác Việt Nam, nên cần so sánh điều kiện để việc học hỏi lan sang nhà cung cấp.',
+    distinctions: 'FDI là một quan hệ đầu tư xuyên biên giới. Kim ngạch xuất khẩu là giá trị giao dịch gộp. Năng suất và giá trị gia tăng nội địa cần dữ liệu khác.',
+    critical: 'Ưu đãi có thể thu hút dự án nhưng cạnh tranh ưu đãi quá mức làm giảm phần thu của nhà nước. Chính sách nội địa hóa cần xem chất lượng nhà cung ứng, chi phí đầu vào và cam kết thương mại.',
+    questions: [{ q: 'Kim ngạch điện tử tăng nhưng tỷ lệ linh kiện nhập cũng tăng. Bạn lấy dữ liệu nào để đánh giá sản xuất trong nước có nâng cấp hay chưa?', a: 'Xem giá trị gia tăng theo công đoạn, mua hàng từ nhà cung cấp nội địa đủ điều kiện, năng suất và tiền lương, chi đầu tư kỹ thuật, cùng thu nhập giữ lại sau chuyển lợi nhuận.' }],
+    sources: ['[Ngân hàng Thế giới, Viet Nam 2045: Trading Up in a Changing World](https://www.worldbank.org/en/country/vietnam/publication/viet-nam-2045-trading-up-in-a-changing-world)']
+  }
+]);

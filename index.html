@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Financial Knowledge Atlas — bản đồ tri thức tương tác về kinh tế, tài chính, ngân hàng, thị trường vốn và kinh tế chính trị, dành cho tự học.">
+  <title>Financial Knowledge Atlas</title>
+  <script>
+    (function () { try { var s = JSON.parse(localStorage.getItem('fka.v1') || '{}'); var t = (s.settings || {}).theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.documentElement.setAttribute('data-theme', t); } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); } })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <a class="brand" href="#/map"><span class="logo">A</span><span><b>Financial Knowledge Atlas</b><small>Bản đồ tri thức tài chính</small></span></a>
+      <nav id="nav" aria-label="Điều hướng chính">
+        <a href="#/map" data-r="map"><span class="n">01</span>Bản đồ tri thức</a>
+        <a href="#/library" data-r="library"><span class="n">02</span>Thư viện học tập</a>
+        <a href="#/vocab" data-r="vocab"><span class="n">03</span>Từ điển chuyên gia</a>
+        <a href="#/world" data-r="world"><span class="n">04</span>Việt Nam &amp; Thế giới</a>
+        <a href="#/cases" data-r="cases"><span class="n">05</span>Tình huống thực tế</a>
+        <a href="#/lab" data-r="lab"><span class="n">06</span>Tư duy như chuyên gia</a>
+        <div class="nav-sep"></div>
+        <a href="#/cfa" data-r="cfa"><span class="n">◇</span>Liên kết CFA</a>
+        <a href="#/notes" data-r="notes"><span class="n">✎</span>Sổ tay &amp; tiến độ</a>
+        <a href="#/about" data-r="about"><span class="n">?</span>Phương pháp &amp; hướng dẫn</a>
+      </nav>
+      <div class="side-progress" id="side-progress"></div>
+    </aside>
+    <div id="main">
+      <header id="topbar">
+        <button class="btn icon ghost" id="menu-btn" aria-label="Mở menu">☰</button>
+        <div class="search-box">
+          <span class="ico">⌕</span>
+          <input id="gq" type="search" placeholder="Tìm khái niệm, thuật ngữ, tình huống… (không dấu cũng được)" autocomplete="off" aria-label="Tìm kiếm toàn cục">
+          <kbd>/</kbd>
+          <div class="search-drop" id="gdrop"></div>
+        </div>
+        <div class="top-actions"><button class="btn icon ghost" id="theme-btn" title="Đổi giao diện sáng/tối">☾</button></div>
+      </header>
+      <main id="view"></main>
+    </div>
+  </div>
+
+  <noscript><p style="padding:20px">Ứng dụng cần bật JavaScript.</p></noscript>
+
+  <!-- Lõi -->
+  <script src="assets/js/core.js"></script>
+  <!-- Nội dung (chỉnh sửa / mở rộng trong thư mục content/) -->
+  <script src="content/meta.js"></script>
+  <script src="content/concepts-a-economics.js"></script>
+  <script src="content/concepts-b-banking.js"></script>
+  <script src="content/concepts-c-corporate.js"></script>
+  <script src="content/concepts-d-markets.js"></script>
+  <script src="content/concepts-e-political.js"></script>
+  <script src="content/concepts-f-vietnam.js"></script>
+  <script src="content/relations.js"></script>
+  <script src="content/chains.js"></script>
+  <script src="content/jargon.js"></script>
+  <script src="content/cases-vietnam.js"></script>
+  <script src="content/cases-global.js"></script>
+  <script src="content/scenarios.js"></script>
+  <script src="content/countries.js"></script>
+  <!-- Ứng dụng -->
+  <script src="assets/js/graph.js"></script>
+  <script src="assets/js/views.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
